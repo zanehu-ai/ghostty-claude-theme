@@ -57,6 +57,10 @@ Based on [Anthropic](https://anthropic.com)'s brand color system:
 | 6 / 14 | `#2E8B8B` Teal | `#4EAAAA` Light teal |
 | 7 / 15 | `#141413` Foreground | `#3D3D3C` Dark gray |
 
+## Disclaimer
+
+This is an unofficial community theme. "Claude" and "Anthropic" are trademarks of Anthropic, PBC. This project is not affiliated with, endorsed by, or sponsored by Anthropic.
+
 ## License
 
 MIT
