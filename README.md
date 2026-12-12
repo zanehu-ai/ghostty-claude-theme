@@ -24,13 +24,13 @@ A warm, eye-friendly [Ghostty](https://ghostty.org) terminal theme inspired by [
 ```bash
 mkdir -p ~/.config/ghostty/themes
 curl -o ~/.config/ghostty/themes/Claude \
-  https://raw.githubusercontent.com/techfitmaster/ghostty-claude-theme/main/Claude
+  https://raw.githubusercontent.com/zanehu-ai/ghostty-claude-theme/main/Claude
 ```
 
 ### Option 2: Clone and symlink
 
 ```bash
-git clone https://github.com/techfitmaster/ghostty-claude-theme.git
+git clone https://github.com/zanehu-ai/ghostty-claude-theme.git
 ln -sf "$(pwd)/ghostty-claude-theme/Claude" ~/.config/ghostty/themes/Claude
 ```
 
